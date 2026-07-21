@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>VTEM 자동화 대시보드</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f4f4f4; }
+        h1 { color: #2c3e50; }
+        button { padding: 10px 20px; background: #3498db; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>VTEM 자동화 & 대시보드</h1>
+    <div id="graph">{{ graph|safe }}</div>
+    
+    <form action="/run_task" method="post">
+        <input type="text" name="task" placeholder="작업 이름" required>
+        <button type="submit">작업 실행</button>
+    </form>
+    
+    <p><a href="/static/log.txt" target="_blank">로그 보기</a></p>
+</body>
+</html>
