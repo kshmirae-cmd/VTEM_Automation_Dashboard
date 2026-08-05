@@ -4,7 +4,7 @@ Local Vision Classification Agent (Ollama + Llava)
 
 NODE 1: SOURCE_FOLDER  (00_4번_Opal_비전대기방) — polled locally
 NODE 2: Ollama Llava vision model — classification
-NODE 3: MAILBOX_FOLDER (00_3번_우체국) + BACKUP_FOLDER (BDB_백업)
+NODE 3: MAILBOX_FOLDER (00_3번_우체국 (수집·임시)) + BACKUP_FOLDER (BDB_백업)
 
 SETUP REQUIRED:
 - Fill in the 3 paths below with your actual Google Drive local sync paths.
@@ -20,10 +20,10 @@ import ollama
 # CONFIG — 폴더는 전부 구글 드라이브(G:) 고정
 # (G/Z/D 우선순위는 Ollama 모델 설치 공간 선택용이며 여기와 무관 — 00_설치안내.md 참고)
 # ============================================================
-DRIVE_ROOT = r"G:\내 드라이브"
+DRIVE_ROOT = r"G:\내 드라이브\CDB"
 
 SOURCE_FOLDER  = os.path.join(DRIVE_ROOT, "00_4번_Opal_비전대기방")
-MAILBOX_FOLDER = os.path.join(DRIVE_ROOT, "00_3번_우체국")
+MAILBOX_FOLDER = os.path.join(DRIVE_ROOT, "00_3번_우체국 (수집·임시)")
 BACKUP_FOLDER  = os.path.join(DRIVE_ROOT, "BDB_백업")
 
 VISION_MODEL = "llava"  # or "paligemma" if installed

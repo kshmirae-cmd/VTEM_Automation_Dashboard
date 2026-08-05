@@ -13,7 +13,7 @@ polling하여 Ollama의 Llava 비전 모델로 이미지를 부서별로 분류�
 
 ## 설치 요약 (Windows 로컬 PC에서 직접 수행)
 1. `docs/00_설치안내.md` STEP 1~4 순서대로 Ollama + llava 모델 설치
-2. `G:\내 드라이브\` 하위 3개 폴더(`00_4번_Opal_비전대기방`, `00_3번_우체국`, `BDB_백업`) 존재 확인
+2. `G:\내 드라이브\CDB\` 하위 3개 폴더(`00_4번_Opal_비전대기방`, `00_3번_우체국 (수집·임시)`, `BDB_백업`) 존재 확인
 3. 이 `vision_classifier` 폴더를 로컬(예: `D:\젬마\classifier\`)에 복사
 4. `pip install -r requirements.txt`
 5. `run_classifier.bat` 실행
