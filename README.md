@@ -10,6 +10,7 @@ VTEM(Virtual Task Execution Manager) 프로젝트는 자동화 스크립트와 �
 - `templates/` : HTML 템플릿
 - `data/` : 데이터 저장소
 - `main.py` : 메인 애플리케이션
+- `vision_classifier/` : 로컬 비전 분류 도구 (Ollama + Llava, Windows 로컬 PC 전용 — 자세한 내용은 `vision_classifier/README.md` 참고)
 
 ## 설치 방법
 1. `pip install -r requirements.txt`
